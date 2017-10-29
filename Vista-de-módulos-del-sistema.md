@@ -1,13 +1,12 @@
-# Módulos del sistema
 La estructura general del sistema se puede ver de la siguiente manera:
 
 ![Diagrama de paquetes](https://i.imgur.com/T2ePFZC.png)
 
-### Módulo _app_
+## Módulo _app_
 
 Encargado de realizar una carga de datos en la base de datos inicial al momento de iniciar el sistema, estos incluye a usuarios, reuniones e varias invitaciones a estas.
 
-### Módulo _entidades_  
+## Módulo _entidades_  
 Las entidades del sistema se representan de la siguiente manera:
 
 ![Entidades](https://i.imgur.com/I5dHbS3.png) 
@@ -22,7 +21,7 @@ Las entidades del sistema se representan de la siguiente manera:
 
 **Notificación:** Una notificación incluye el usuario invitado y a qué reunión. Cada usuario contiene un elemento donde puede almacenar notificaciones y poder gestionarlas. Aceptándolas, agregando la reunión indicada a un calendario de su propiedad o rechazarla, eliminado la notificación en cuestión. 
 
-### Módulo _servicios_  
+## Módulo _servicios_  
 
 El sistema provee diferentes servicios REST para que el usuario pueda consumirlos, estos incluyen:
 
@@ -36,7 +35,7 @@ El sistema provee diferentes servicios REST para que el usuario pueda consumirlo
 
 **Mas información:** [Consumo de los servicios REST](https://github.com/lennonprado/MekeMyMeeting/wiki/Consumo-de-los-servicios-REST)
 
-### Módulo _autenticacion_  
+## Módulo _autenticacion_  
 
 Éste módulo se encarga de controlar los servicios que requieren una autenticación del usuario, cada uno de estos servicios al ser consumidos pasan por un filtro para comprobar que el usuario sea válido y esté autorizado.
 
