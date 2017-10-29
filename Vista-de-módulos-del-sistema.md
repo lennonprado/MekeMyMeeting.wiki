@@ -1,4 +1,6 @@
 # Módulos del sistema
+La estructura general del sistema se puede ver de la siguiente manera:
+
 ![Diagrama de paquetes](https://i.imgur.com/T2ePFZC.png)
 
 ### Módulo _app_
