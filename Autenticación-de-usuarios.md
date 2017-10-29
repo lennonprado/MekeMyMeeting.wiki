@@ -27,7 +27,7 @@ Ejemplo utilizando **Postman**:
 
 Para poder utilizar el token en un servicio que requiere autenticación, este mismo debe ser colocado en el Header de **Authorization** de la solicitud al momento de realizarla, el Header debe tener el siguiente formato:
 
-```Authorization Bearer:otD7AVhnPZgwPN9dvsr6JS8d82p1qEFtI4vAYpBLFy+5Zpgi2IbUEMuoONiaAYyYiT+S2K48p65+iQwwgaw8Ew==```
+```Authorization Bearer:otD7AVhnPZgwPN9dvsr6JS8d82p1qEFtI4vAYpB```
 
 Si quisiéramos consumir el servicio de eliminar un usuario, generamos una solicitud DELETE sobre la URL http://localhost:8081/api/usuarios/robert874
 
