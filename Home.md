@@ -13,4 +13,4 @@ Para lograrlo se utilizaron diferentes tecnologías Java, las más destacadas so
 * **Jersey:** Utilizado en el desarrollo de interfaces REST y para que puedan ser consumidas de manera sencilla.
 * **Apache Tomcat:** Principal encargado del despliegue de la aplicación en un servidor web.
 
-El proyecto de ésta aplicación fue creado en **IntelliJ IDEA Ultimate 2017.2.4**
+El proyecto de esta aplicación fue creado en **IntelliJ IDEA Ultimate 2017.2.4**
