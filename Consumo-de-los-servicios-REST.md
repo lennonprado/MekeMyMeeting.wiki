@@ -1,4 +1,4 @@
-# Servicio Usuarios
+a# Servicio Usuarios
 
 ## GET api/usuarios
 **Autorización requerida:** No   
@@ -156,6 +156,9 @@ Formato de Objeto JSON requerido en la solicitud:
 El formato de la fecha ingresado debe coincidir con el siguiente: **dd-MM-yyyy-HH:mm**  
 Un ejemplo seria el siguiente: **28-10-2017-14:30** (28 de octubre del 2017, 14:30 hs)
 
+Si la reunion fué creada correctamente, la solicitud respondera con un mensaje 201.
+
+
 ## GET api/reuniones/{id}
 **Autorización requerida:** Si  
 **Requiere parámetros:** Si  
@@ -196,4 +199,64 @@ Se obtienen todas las reuniones de un usuario que superpongan con una nueva reun
 El formato de la fecha ingresado debe coincidir con el siguiente: **dd-MM-yyyy-HH:mm**  
 Un ejemplo seria el siguiente: **28-10-2017-14:30** (28 de octubre del 2017, 14:30 hs)
 
+# Servicio Salas
 
+## GET api/salas
+**Autorización requerida:** No   
+**URL ejemplo:** http://localhost:8081/api/salas
+
+Se obtienen todas las salas existentes en el sistema, las cuales pueden ser utilizadas para realizar una reunion.
+
+Una solicitud válida responde con el formato del siguiente objeto JSON:
+```json
+[
+    {
+        "idSala": 3,
+        "cantPersonas": 9,
+        "nombre": "Sala 3",
+        "direccion": "Direccion 3"
+    },
+    {
+        "idSala": 7,
+        "cantPersonas": 5,
+        "nombre": "Sala 1",
+        "direccion": "Direccion 1"
+    },
+    {
+        "idSala": 11,
+        "cantPersonas": 4,
+        "nombre": "Sala 2",
+        "direccion": "Direccion 2"
+    }
+]
+```
+
+## POST api/salas
+**Autorización requerida:** Si  
+**URL ejemplo:** http://localhost:8081/api/salas
+
+Permite agregar nuevas salas al sistema, con su capacidad, nombre y dirección.
+
+Formato de Objeto JSON requerido en la solicitud:  
+```json
+{
+    "cantPersonas": 56,
+    "nombre": "Sala 4",
+    "direccion": "Direccion 4"
+}
+```
+
+Si la sala fué creada correctamente, la solicitud respondera con un mensaje 201.
+
+
+## DELETE api/salas/{id}
+**Autorización requerida:** Si  
+**URL ejemplo:** http://localhost:8081/api/salas/3
+
+Permite eliminar a una sala en especifico del sistema.
+
+Una solicitud válida responderá con el código 200, confirmando el borrado de la sala.
+
+# Servicio Autenticación
+
+Para el uso del servicio de autenticación ver **[Autenticación de usuarios](https://github.com/lennonprado/MekeMyMeeting/wiki/Autenticaci%C3%B3n-de-usuarios)**
