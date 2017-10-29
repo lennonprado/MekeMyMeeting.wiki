@@ -1,4 +1,4 @@
-a# Servicio Usuarios
+# Servicio Usuarios
 
 ## GET api/usuarios
 **Autorización requerida:** No   
